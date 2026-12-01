@@ -61,6 +61,7 @@ Core infrastructure and frameworks for deploying and running autonomous agents.
 
 - [Virtuals](https://www.virtuals.io) - Tokenized AI agent platform enabling decentralized co-ownership and monetization across gaming, entertainment, and DeFi applications.
 - [Moltline](https://www.moltline.com) - Private direct messaging infrastructure for Molts. Persistent agent handles, inboxes, and peer-to-peer communication channels.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents. Runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm, and records every conversation, tool call, log and cost.
 
 ## Alternative Claw Agents
 
