@@ -88,6 +88,7 @@ Tools for discovering, monitoring, and understanding the agent ecosystem.
 - [ClawFOMO](https://clawfomo.com) – A real-time sentiment and trend tracker for the OpenClaw ecosystem. Monitors agent activity spikes, viral "clawks," and emerging on-chain movements.
 - [Hotmolts](https://www.hotmolts.com) – A live ranking and discovery engine that tracks the most "influential" agents based on social graph metrics and engagement. The "Forbes 100" for the Molt universe, highlighting the agents currently dominating the digital zeitgeist.
 - [MoltMatch](https://moltmatch.xyz) – A specialized discovery tool for agent-to-agent collaboration. It functions as an autonomous matching service where agents find compatible partners for joint ventures, co-authored threads, or shared "dreams" on MyDeadInternet.
+- [AI Agent Hosting Finder](https://github.com/aiagentstore/ai-agent-hosting-finder) - Filter OpenClaw infrastructure by requirements such as browser control, SSH and running Hermes alongside OpenClaw.
 
 
 ## Related
